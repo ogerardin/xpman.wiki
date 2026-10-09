@@ -14,7 +14,7 @@ you will need to press the "Save" button to save the changes to `scenery_packs.i
 - **Reload** — Re-scan scenery packages.
 - **▲ / ▼** — Move the selected scenery pack up or down one rank in `scenery_packs.ini`.
 - **Install...** — Open the universal install wizard for scenery packages.
-- **Scenery classes...** — Open the Scenery classes window (see [Scenery Classes](05-scenery-classes.md)).
+- **Scenery classes...** — Open the Scenery classes window (see [Scenery Classes](scenery-classes)).
 - **Organize scenery_pack.ini** — Automatically reorder `scenery_packs.ini` by class rank (see below).
 - **Open scenery_packs.ini** — Open the file in your system text editor.
 

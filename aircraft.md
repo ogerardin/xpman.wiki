@@ -6,7 +6,7 @@
 ## Toolbar
 
 - **Reload** — Re-scan the X-Plane aircraft folder.
-- **Install...** — Open the universal install wizard to install an aircraft from a `.zip` or `.7z` archive (see [Installing Add-ons](09-installing-addons.md)).
+- **Install...** — Open the universal install wizard to install an aircraft from a `.zip` or `.7z` archive (see [Installing Add-ons](installing-addons)).
 - **Search** — Filter aircraft by name, author, or studio (debounced for responsiveness).
 - **Filter** — Dropdown: `All`, `Category: …`, `Studio: …`, `Studio ≠ Laminar Research`.
 

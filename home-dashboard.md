@@ -11,7 +11,7 @@ The header shows `X-Plane {version} ({variant})` for your selected installation,
 
 The **Start X-Plane** button launches X-Plane. It is disabled if the selected X-Plane installation is for a different platform (e.g. you opened a Windows install on macOS).
 
-The **Install anything...** button opens the universal install wizard (see [Installing Add-ons](09-installing-addons.md)).
+The **Install anything...** button opens the universal install wizard (see [Installing Add-ons](installing-addons)).
 
 ## X-Plane Updates Available
 
@@ -27,4 +27,4 @@ Four clickable tiles let you jump to each management panel: **Aircraft**, **Scen
 
 ## Updates Available
 
-When enabled addons support the Skunkcrafts Updater protocol and have updates pending, they are listed here grouped by **Aircraft**, **Scenery**, and **Plugins**. Disabled plugins and scenery are omitted. Each row shows the addon name, `current → latest`, and an **Update** button that opens the Skunkcrafts update wizard (see [Updating Add-ons](10-updating-addons.md)).
+When enabled addons support the Skunkcrafts Updater protocol and have updates pending, they are listed here grouped by **Aircraft**, **Scenery**, and **Plugins**. Disabled plugins and scenery are omitted. Each row shows the addon name, `current → latest`, and an **Update** button that opens the Skunkcrafts update wizard (see [Updating Add-ons](updating-addons)).

@@ -8,13 +8,13 @@ If you select a folder that is not a valid X-Plane installation, XPman shows the
 
 When running the EXE or MSI installer, Windows SmartScreen may display a warning. Click **More info** then **Run anyway** — XPman is 100% open source and all build code is public and auditable.
 
-See [Installation](00-introduction.md#windows) for details.
+See [Installation](Home#windows) for details.
 
 ## macOS Gatekeeper
 
 macOS may block the app because it is not signed with an Apple Developer ID. Go to **System Settings > Privacy & Security** and click **Open Anyway** to allow it to run.
 
-See [Installation](00-introduction.md#macos) for details.
+See [Installation](Home#macos) for details.
 
 ## macOS Quarantine on Plugins
 
