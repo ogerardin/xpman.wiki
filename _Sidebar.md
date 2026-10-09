@@ -1,0 +1,15 @@
+# XPman User Manual
+
+- [Home](Home)
+- [Getting Started](getting-started)
+- [Home Dashboard](home-dashboard)
+- [Aircraft](aircraft)
+- [Scenery](scenery)
+- [Scenery Classes](scenery-classes)
+- [Navdata](navdata)
+- [Plugins](plugins)
+- [Tools](tools)
+- [Installing Addons](installing-addons)
+- [Updating Addons](updating-addons)
+- [Settings](settings)
+- [Troubleshooting](troubleshooting)
