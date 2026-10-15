@@ -15,12 +15,10 @@ Plugins are displayed as a tree. System plugins show a system icon. Columns:
 | Column | Description |
 |--------|-------------|
 | System icon | Shown for built-in/system plugins |
-| Update marker | Shown when an enabled plugin has a Skunkcrafts update available |
 | **Enabled** | Toggle switch |
 | **Name** | Plugin name |
 | **Description** | Short description |
-| **Version** | Installed version (extracted from native binary) |
-| **Latest version** | Latest available version |
+| **Version** | Installed version (extracted from native binary); an **Update available** pill appears when a Skunkcrafts update is available and shows the latest version on hover |
 
 ### FlyWithLua
 
@@ -35,6 +33,7 @@ Right-click a plugin for:
 - **Enable plugin** / **Disable plugin**
 - **Uninstall plugin** — Confirmation dialog with details.
 - **Inspect** — Opens Inspection results.
+- **Properties** — Shows a read-only Properties window with all object properties.
 - **Update via Skunkcrafts Updater** — Available only for enabled plugins that support updates.
 - **Skunkcrafts: Locked by developer**
 - **Links** — Dynamic submenu.
@@ -50,6 +49,7 @@ Right-click a FlyWithLua script for:
 - **Open in text editor**
 - **Manuals** — Dynamic submenu.
 - **Links** — Dynamic submenu.
+- **Properties** — Shows a read-only Properties window with all object properties.
 - **Uninstall script** — Confirmation dialog.
 
 ## Empty States
