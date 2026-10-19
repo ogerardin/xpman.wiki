@@ -14,9 +14,11 @@ from their repositories, without requiring installation of the Skunkcraft update
 ## Starting an Update
 
 - Click **Update** in the Home dashboard.
-- Or right-click the addon and choose **Update via Skunkcrafts Updater**.
+- Or right-click the addon and choose **Update via Skunkcrafts Updater** (shown only when an update is available).
 
 ## Skunkcrafts Update Wizard
+
+The wizard window is resizable, and remembers its size between sessions; it always opens centered. The bounds are kept unchanged when navigating between pages.
 
 ### Page 1 — Review
 
