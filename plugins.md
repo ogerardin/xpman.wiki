@@ -18,11 +18,15 @@ Plugins are displayed as a tree. System plugins show a system icon. Columns:
 | **Enabled** | Toggle switch |
 | **Name** | Plugin name |
 | **Description** | Short description |
-| **Version** | Installed version (extracted from native binary); an **Update available** pill appears when a Skunkcrafts update is available and shows the latest version on hover |
+| **Version** | Installed version (from the native binary, or the script header for FlyWithLua scripts); an **Update available** pill appears when a Skunkcrafts update is available and shows the latest version on hover |
 
 ### FlyWithLua
 
 The FlyWithLua plugin node expands to show its Lua scripts, plus groups **Disabled scripts (n)** and **Quarantined scripts (n)**.
+
+**SGES updates:** The SGES archive ships a Skunkcrafts updater config next to its `Scripts/` folder; XPman installs it into the `FlyWithLua` folder, which is the addon base folder the Skunkcrafts protocol expects. SGES is therefore the updatable addon: updates appear on the **SGES script row** (right-click → **Update via Skunkcrafts Updater**), not on the FlyWithLua plugin row. Uninstalling SGES removes the config.
+
+**Skunkcrafts cfg slot:** the Skunkcrafts protocol has a single updater-cfg slot per addon base folder (`FlyWithLua/skunkcrafts_updater.cfg`) — a protocol-level constraint shared with the standalone Skunkcrafts Updater. If two Skunkcrafts-managed FlyWithLua scripts are ever installed, the last one installed wins the slot (its cfg overwrites the other's), and the identity guard makes the update pill follow whichever script matches the surviving cfg. Today SGES is the only such script, so no conflict is possible. Per-addon cfg filenames (e.g. `skunkcrafts_updater.sges.cfg`) and per-addon subfolders (e.g. `FlyWithLua/sges/`) would lift the limitation, but the protocol does not support either.
 
 ### SimLoad Manager
 
@@ -74,8 +78,5 @@ Right-click a FlyWithLua script for:
 - **Links** — Dynamic submenu.
 - **Properties** — Shows a read-only Properties window with all object properties.
 - **Uninstall script** — Confirmation dialog.
-
-## Empty States
-
-- **"Loading plugins..."** — While scanning.
-- **"No plugins to show"** — When no plugins are found.
+- **Update via Skunkcrafts Updater** — Available only for enabled scripts that have an update available (e.g. SGES).
+- **Skunkcrafts: Locked by developer** — Shown when the developer has disabled remote updates.
