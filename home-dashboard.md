@@ -15,7 +15,14 @@ The **Install anything...** button opens the universal install wizard (see [Inst
 
 ## X-Plane Updates Available
 
-When a new X-Plane version is available, the dashboard shows rows for **Release** and/or **Beta** updates with a version arrow (`current → available`). Click **Run Installer** to launch the updater. A **Release notes** link is shown when available. Beta updates show a confirmation dialog with the hint: *"Check for new betas as well as updates."*
+When a new X-Plane version is available, the dashboard shows one **X-Plane** row with the installed version and all offered **Stable** and **Beta** versions together. Click **Update…** to review the channel before opening the installer. Stable is selected initially when both are offered; when only one is offered, its channel is named explicitly. A **Release notes** link follows the selected channel when available.
+
+Click **Open X-Plane Installer** to continue, then manually click **Update X-Plane** in the installer. XPman does not select the installer's update channel for you:
+
+- For **Stable**, leave **Check for new betas as well as updates** unchecked on the installer's Welcome page.
+- For **Beta**, check that box. The review shows the existing installer screenshot to help you locate it; the screenshot is shown only when Beta is selected.
+
+Cancelling the review does not open the installer or change your installation.
 
 ## Disk Usage
 
@@ -23,10 +30,10 @@ A horizontal segmented bar shows disk space consumed by: Aircraft, Global scener
 
 ## Library Tiles
 
-Four clickable tiles let you jump to each management panel: **Aircraft**, **Scenery**, **Nav data**, **Plugins**. Counts reflect what X-Plane actually loads: all aircraft, enabled scenery entries, enabled plugins, and installed nav data layers. Each tile shows a badge with `N updates` when Skunkcrafts updates are available for that category. Disabled plugins and scenery are excluded from the update count; Skunkcrafts-updatable FlyWithLua scripts (e.g. SGES) count under **Plugins**.
+Four clickable tiles let you jump to each management panel: **Aircraft**, **Scenery**, **Nav data**, **Plugins**. Counts reflect what X-Plane actually loads: all aircraft, enabled scenery entries, enabled plugins, and installed nav data layers. Each tile shows a badge with `N updates` when Skunkcrafts updates are available for that category; the badge counts addons — an addon with updates pending on both the stable and the beta channel counts once. Disabled plugins and scenery are excluded from the update count; Skunkcrafts-updatable FlyWithLua scripts (e.g. SGES) count under **Plugins**.
 
 The **Nav data** tile shows the number of layers that have data files installed and are actually read by X-Plane (layers shadowed by a sim-wide override are excluded). It also shows red and orange pills reporting the total number of error and warning messages across those active layers — e.g. a cycle mismatch between `earth_fix.dat` and `FAACIFP18`, or US-only coverage.
 
 ## Updates Available
 
-When enabled addons support the Skunkcrafts Updater protocol and have updates pending, they are listed here grouped by **Aircraft**, **Scenery**, and **Plugins**. Skunkcrafts-updatable FlyWithLua scripts (e.g. SGES) are listed under **Plugins**. Disabled plugins, scenery, and FlyWithLua scripts are omitted. Each row shows the addon name, `current → latest`, and an **Update** button that opens the Skunkcrafts update wizard (see [Updating Add-ons](updating-addons)).
+When enabled addons support the Skunkcrafts Updater protocol and have updates pending, they are listed here grouped by **Aircraft**, **Scenery**, and **Plugins**. Skunkcrafts-updatable FlyWithLua scripts (e.g. SGES) are listed under **Plugins**. Disabled plugins, scenery, and FlyWithLua scripts are omitted. Each addon appears once, with its installed version and all offered versions together (for example, `Stable 2.1 · Beta 2.2-b1`). Click **Update…** to open the same channel-review wizard as the management panels. Choose the channel there; Stable is selected initially when both are offered (see [Updating Add-ons](updating-addons)).
